@@ -1,0 +1,15 @@
+.float{position:absolute;bottom:-40px;animation:rise linear infinite;opacity:.6}
+@keyframes rise{to{transform:translateY(-110vh) rotate(30deg)}}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@keyframes pulse{50%{transform:scale(1.15)}}
+@keyframes pop{to{transform:scale(2);opacity:0}}
+@keyframes show{from{opacity:0;transform:translateY(20px)}}
+#field button{animation:bob 2.4s ease-in-out infinite}#field button.got{animation:pop .5s forwards;pointer-events:none}
+#loader img{animation:pulse 1s infinite}
+.env .note{transition:.8s .2s}.env.open .note{opacity:1;transform:translateY(-95px)}
+.env img{transition:transform .5s}.env:hover img,.env.open img{transform:scale(1.04)}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+#letter{animation:show 1s}
+.burst{position:fixed;pointer-events:none;z-index:5;animation:fly 1.4s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y));opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.float,.burst{display:none}#field button.got{visibility:hidden}}
