@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little World For You</title><link rel="icon" href="assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<div id="loader"><img src="assets/heart.png" alt=""><p>Making a little world</p></div>
+<div id="sky" aria-hidden="true"></div>
+<header><img src="assets/logo.png" alt="A Little World For You">
+<div class="music"><button id="mute" aria-pressed="false">🎵 Music off</button><input id="vol" type="range" min="0" max="100" value="45" aria-label="Volume"></div>
+<div id="progress" role="status"></div></header>
+<main>
+<section class="stage active"><h1>Hey Nivvy... ❤️</h1><p>Someone made a little world just for you.<br>Are you ready to discover something special?</p>
+<button id="envelope" class="env" aria-label="Open the envelope"><i class="note">This little world is yours, Nivvy 💕</i><img src="assets/envelope.png" alt=""></button>
+<p class="hint">Tap the envelope</p><button class="btn next" hidden>Enter My Little World ❤️</button></section>
+<section class="stage"><h2>Collect My Hearts 💕</h2><p id="count">0 of 5 hearts</p><div id="field"></div><p id="msg" aria-live="polite">Tap each heart.</p><button class="btn next" hidden>Keep going</button></section>
+<section class="stage"><h2>A Little Question 🥹</h2><p>Nivvy, do you know how special you are to me?</p><div id="options"></div><p id="reply" aria-live="polite"></p><button class="btn next" hidden>Continue</button></section>
+<section class="stage"><h2>Our Little Memories 📸</h2><p>Flip all five cards.</p><div id="cards"></div><button class="btn next" hidden>Read my letter</button></section>
+<section class="stage"><h2>To My Special Nivvy ❤️</h2><button id="final" class="env" aria-label="Open the letter"><img src="assets/envelope.png" alt=""></button>
+<article id="letter" hidden><p>Dear Nivvy,</p>
+<p>I don't know if words can ever fully explain how much you mean to me.</p>
+<p>But I wanted to create something special just for you, something that could remind you how much I appreciate you.</p>
+<p>You have a special place in my thoughts, and even the smallest moments connected to you can make my day brighter.</p>
+<p>I love your little ways, your smile, your personality, and all those tiny things that make you who you are.</p>
+<p>I don't need everything to be perfect. I just hope we can keep sharing beautiful moments, making memories and bringing smiles to each other's days.</p>
+<p>Thank you for being you, Nivvy.</p><p>With lots of love,<br><br>Yours,<br>Adi ❤️</p>
+<p class="made">Made with love, especially for you.</p><button class="btn" id="replay">Replay our story</button></article></section>
+</main>
+<footer><img src="assets/logo.png" alt=""><p>Created by Adi for Nivvy</p></footer>
+<script src="js/music.js"></script><script src="js/effects.js"></script><script src="js/game.js"></script><script src="js/main.js"></script></body></html>
