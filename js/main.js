@@ -1,1 +1,10 @@
-
+Effects.sky();Game.setup();Game.go(0);
+setTimeout(()=>$('#loader').classList.add('done'),900);
+const label=on=>{$('#mute').textContent=on?'🎵 Music on':'🎵 Music off';$('#mute').setAttribute('aria-pressed',on)};
+let started=false;
+$('#mute').onclick=()=>{started=true;label(Music.toggle())};
+$('#vol').oninput=e=>Music.volume(e.target.value/100);
+$('#envelope').onclick=e=>{e.currentTarget.classList.add('open');if(!started){started=true;label(Music.toggle())}Effects.burst(14);$('.next').hidden=false;$('.hint').hidden=true};
+document.querySelectorAll('.next').forEach(b=>b.onclick=Game.next);
+$('#final').onclick=e=>{const env=e.currentTarget;env.classList.add('open');Music.chime(1000);setTimeout(()=>{env.hidden=true;$('#letter').hidden=false;Effects.burst(40)},700)};
+$('#replay').onclick=()=>location.reload();
